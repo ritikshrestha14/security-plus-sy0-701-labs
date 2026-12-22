@@ -1,0 +1,135 @@
+SW1#show running-config
+Building configuration...
+
+Current configuration : 1999 bytes
+!
+version 15.0
+service timestamps log datetime msec
+no service timestamps debug datetime msec
+no service password-encryption
+!
+hostname SW1
+!
+!
+!
+no ip domain-lookup
+!
+!
+!
+spanning-tree mode pvst
+spanning-tree extend system-id
+!
+interface FastEthernet0/1
+!
+interface FastEthernet0/2
+!
+interface FastEthernet0/3
+!
+interface FastEthernet0/4
+ description SYSLOG-TEST-PORT
+!
+interface FastEthernet0/5
+ description UNUSED-HARDENED
+ shutdown
+!
+interface FastEthernet0/6
+ description UNUSED-HARDENED
+ shutdown
+!
+interface FastEthernet0/7
+ description UNUSED-HARDENED
+ shutdown
+!
+interface FastEthernet0/8
+ description UNUSED-HARDENED
+ shutdown
+!
+interface FastEthernet0/9
+ description UNUSED-HARDENED
+ shutdown
+!
+interface FastEthernet0/10
+ description UNUSED-HARDENED
+ shutdown
+!
+interface FastEthernet0/11
+ description UNUSED-HARDENED
+ shutdown
+!
+interface FastEthernet0/12
+ description UNUSED-HARDENED
+ shutdown
+!
+interface FastEthernet0/13
+ description UNUSED-HARDENED
+ shutdown
+!
+interface FastEthernet0/14
+ description UNUSED-HARDENED
+ shutdown
+!
+interface FastEthernet0/15
+ description UNUSED-HARDENED
+ shutdown
+!
+interface FastEthernet0/16
+ description UNUSED-HARDENED
+ shutdown
+!
+interface FastEthernet0/17
+ description UNUSED-HARDENED
+ shutdown
+!
+interface FastEthernet0/18
+ description UNUSED-HARDENED
+ shutdown
+!
+interface FastEthernet0/19
+ description UNUSED-HARDENED
+ shutdown
+!
+interface FastEthernet0/20
+ description UNUSED-HARDENED
+ shutdown
+!
+interface FastEthernet0/21
+ description UNUSED-HARDENED
+ shutdown
+!
+interface FastEthernet0/22
+ description UNUSED-HARDENED
+ shutdown
+!
+interface FastEthernet0/23
+ description UNUSED-HARDENED
+ shutdown
+!
+interface FastEthernet0/24
+ description UNUSED-HARDENED
+ shutdown
+!
+interface GigabitEthernet0/1
+!
+interface GigabitEthernet0/2
+!
+interface Vlan1
+ ip address 192.168.10.2 255.255.255.0
+!
+ip default-gateway 192.168.10.1
+!
+logging 192.168.10.10
+!
+!
+!
+line con 0
+!
+line vty 0 4
+ login
+line vty 5 15
+ login
+!
+!
+!
+ntp server 192.168.10.10
+!
+end
