@@ -1,0 +1,13 @@
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+
+# Accidental secrets or private keys
+.env
+*.key
+*.pem
+id_ed25519
+id_rsa
+s
