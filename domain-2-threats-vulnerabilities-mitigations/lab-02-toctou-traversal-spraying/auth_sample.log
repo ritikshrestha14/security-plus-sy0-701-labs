@@ -1,0 +1,11 @@
+2026-12-30T01:10:02Z event=auth_success src_ip=192.0.2.10 user=r.shrestha reason=ok lockout=false
+2026-12-30T01:12:04Z event=auth_failure src_ip=198.51.100.42 user=a.chen reason=bad_password lockout=false
+2026-12-30T01:12:07Z event=auth_failure src_ip=198.51.100.42 user=m.silva reason=bad_password lockout=false
+2026-12-30T01:12:11Z event=auth_failure src_ip=198.51.100.42 user=k.okafor reason=bad_password lockout=false
+2026-12-30T01:12:14Z event=auth_failure src_ip=198.51.100.42 user=s.brooks reason=bad_password lockout=false
+2026-12-30T01:12:18Z event=auth_success src_ip=198.51.100.42 user=d.nguyen mfa_prompted=true
+2026-12-30T01:18:22Z event=auth_failure src_ip=203.0.113.19 user=j.patel reason=bad_password lockout=false
+2026-12-30T01:18:23Z event=auth_failure src_ip=203.0.113.19 user=j.patel reason=bad_password lockout=false
+2026-12-30T01:18:24Z event=auth_failure src_ip=203.0.113.19 user=j.patel reason=bad_password lockout=false
+2026-12-30T01:18:25Z event=auth_failure src_ip=203.0.113.19 user=j.patel reason=bad_password lockout=false
+2026-12-30T01:18:26Z event=acct_lockout src_ip=203.0.113.19 user=j.patel reason=max_attempts lockout=true
