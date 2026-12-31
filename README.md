@@ -16,6 +16,7 @@ Practical lab builds, sanitized configurations, and verification evidence docume
 | :--- | :--- | :--- | :--- | :--- |
 | [Lab 01: Switchport Port Security & Rogue-Device Mitigation](./domain-2-threats-vulnerabilities-mitigations/lab-01-port-security/01-port-security.md) | 2.4, 2.5 | Cisco Packet Tracer | Sticky MAC, `maximum 1`, `shutdown`/`restrict` violation modes, rogue-device blocking | Complete |
 | [Lab 02: TOCTOU, Path Traversal & Password Attacks](./domain-2-threats-vulnerabilities-mitigations/lab-02-toctou-traversal-spraying/README.md) | 2.3, 2.4 | Kali Linux (Python 3 + SQLite) | Race conditions, atomic updates, canonical paths, spraying vs. brute force, salted `scrypt` | Complete |
+| [Lab 03: Local Host-Integrity Audit (chkrootkit & rkhunter)](./domain-2-threats-vulnerabilities-mitigations/lab-03-rootkit-detection/README.md) | 2.4, 2.5 | Kali Linux (Dell Latitude 5300) | Rootkits, `chkrootkit`, `rkhunter`, false-positive triage, FIM baselines, SSH hardening | Complete |
 
 
 
